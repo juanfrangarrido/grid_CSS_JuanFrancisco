@@ -1,0 +1,24 @@
+.container{
+    display: grid;
+    background-color: lightgray;
+    font-size: 40px;
+    width: 100%;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 50px 50px;
+
+}
+.d1{
+    background-color: rgb(53, 90, 255);
+}
+.d2{
+    background-color: rgb(240, 72, 72);
+}
+.d3{
+    background-color: rgb(72, 240, 240);
+}
+.d4{
+    background-color: rgb(248, 106, 224);
+}
+.d5{
+    background-color: rgb(172, 248, 106);
+}
